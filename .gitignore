@@ -1,0 +1,47 @@
+# Environment
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+.pytest_cache/
+
+# Node
+node_modules/
+dist/
+build/
+
+# SQLite (local dev; Docker uses named volume)
+*.db
+
+# Test / coverage
+coverage/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/
+
+# npm
+npm-debug.log*
+
+# logs
+*.log
+
+# macOS
+.AppleDouble
+.LSOverride
+
+# Docker
+data/
+
+# VSCode workspace
+*.code-workspace
+
+# Vite
+*.tsbuildinfo
